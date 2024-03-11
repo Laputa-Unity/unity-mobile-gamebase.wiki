@@ -3,7 +3,7 @@
 - ApiCompatibilityLevel : **.NET Standard 2.1**
 # Table of Contents
 ## Singleton System
-- Config Controller
+- [Config Controller](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Config-Controller)
 - Sound Controller
 - Popup Controller
 - Vibration Controller
