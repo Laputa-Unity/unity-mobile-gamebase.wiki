@@ -8,11 +8,21 @@
 - Sound:
   - [Sound Config]()
   - [Sound Controller](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Sound-Controller)
-- Popup Controller
-- Vibration Controller
+- Popup:
+  - [Popup Config]()
+  - [Popup Controller]()
+- Vibration
+  - [Vibration Config]()
+  - [Vibration Controller]()
 - Visual Effect Controller
+  - [Visual Effect Config]()
+  - [Visual Effect Controller]()
 - Internet Controller
+  - [Internet Config]()
+  - [Internet Controller]()
 - Loading Controller
+  - [Loading Config]()
+  - [Loading Controller]
 ## Extension Packages
 - Custom Build Report
 - Custom Hierarchy
