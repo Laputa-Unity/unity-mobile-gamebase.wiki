@@ -1,16 +1,14 @@
 # What
-- **Sound controller** is used to handle sound in game.
+- [SoundController.cs](https://github.com/Laputa-Unity/unity-mobile-gamebase/blob/main/Assets/_Project/Scripts/System/Controller/SoundController.cs) is used to handle sound in game.
 - There are 2 types of sounds:
   - **Background music:** this is the sound of long music segments played continuously or repeated during gameplay.
   - **Effect sound:** this is the sound for effects. It's usually short and played when there is an interaction or effect happening in the game.
-
-![image](https://github.com/Laputa-Unity/unity-mobile-gamebase/assets/52252046/01b3c1a8-3cbc-400e-997e-6228162e8e16)
 
 # Usages
 - To turn on/off music in setting:
 
 ``` csharp
-Data.FxSoundState = true;
+Data.PlayerData.MusicState = true;
 // or
 Data.BgSoundState = false;
 ```
@@ -18,9 +16,9 @@ Data.BgSoundState = false;
 - To turn on/off sound in setting:
 
 ``` csharp
-Data.FxSoundState = true;
+Data.PlayerData.SoundState = true;
 // or
-Data.FxSoundState = false;
+Data.PlayerData.SoundState = false;
 ```
 
 - To play music:
