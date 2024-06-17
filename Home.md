@@ -5,11 +5,11 @@
 ## System
 - [Data Storage](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Data-storage)
 - Sound
-- Popup:
+- Popup
 - Vibration
-- Visual Effect Controller
-- Internet Controller
-- Loading Controller
+- Visual Effect
+- Internet
+- Loading
 ## Extension Packages
 - Custom Data
 - Custom Build Report
@@ -18,3 +18,5 @@
 - Custom Tween
 - Custom PlayerPref
 ## ThirdParty
+- Lean
+- TextMeshPro
