@@ -3,26 +3,13 @@
 - ApiCompatibilityLevel : **.NET Standard 2.1**
 # Table of Contents
 ## System
-- Data: 
-  - [Config Controller](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Config-Controller)
-- Sound:
-  - [Sound Config]()
-  - [Sound Controller](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Sound-Controller)
+- [Data Storage](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Data-storage)
+- Sound
 - Popup:
-  - [Popup Config]()
-  - [Popup Controller]()
 - Vibration
-  - [Vibration Config]()
-  - [Vibration Controller]()
 - Visual Effect Controller
-  - [Visual Effect Config]()
-  - [Visual Effect Controller]()
 - Internet Controller
-  - [Internet Config]()
-  - [Internet Controller]()
 - Loading Controller
-  - [Loading Config]()
-  - [Loading Controller]()
 ## Extension Packages
 - Custom Data
 - Custom Build Report
