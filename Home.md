@@ -4,7 +4,7 @@
 # Table of Contents
 ## System
 - [Data Storage](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Data-storage)
-- Sound
+- [Setting](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Setting)
 - Popup
 - Vibration
 - Visual Effect
