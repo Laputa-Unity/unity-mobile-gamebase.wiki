@@ -10,7 +10,7 @@
 ``` csharp
 Data.PlayerData.MusicState = true;
 // or
-Data.BgSoundState = false;
+Data.PlayerData.MusicState = false;
 ```
 
 - To turn on/off sound in setting:
