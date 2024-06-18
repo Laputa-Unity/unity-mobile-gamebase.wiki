@@ -1,5 +1,6 @@
 # What
-- [SoundController.cs](https://github.com/Laputa-Unity/unity-mobile-gamebase/blob/main/Assets/_Project/Scripts/System/Controller/SoundController.cs) is used to handle sound in game and configure sound settings through **SoundConfig.asset** .
+- [SoundController.cs](https://github.com/Laputa-Unity/unity-mobile-gamebase/blob/main/Assets/_Project/Scripts/System/Controller/SoundController.cs) is used to handle sound in game and configure sound settings through **SoundConfig.asset**.
+- [VibrationController.cs](https://github.com/Laputa-Unity/unity-mobile-gamebase/blob/main/Assets/_Project/Scripts/System/Controller/VibrationController.cs) is used to handle vibration in game and configure vibration settings through **VibrationConfig.asset**.
 - There are 2 types of sounds:
   - **Background music:** this is the sound of long music segments played continuously or repeated during gameplay.
   - **Effect sound:** this is the sound for effects. It's usually short and played when there is an interaction or effect happening in the game.
@@ -31,4 +32,11 @@ SoundController.Instance.PlayBackground(SoundName.Introduction);
 
 ``` csharp
 SoundController.Instance.PlayFx(SoundName.Shoot);
+```
+
+- To vibrate:
+```
+VibrationController.Instance.HapticLight();
+VibrationController.Instance.HapticMedium();
+VibrationController.Instance.HapticHeavy();
 ```
