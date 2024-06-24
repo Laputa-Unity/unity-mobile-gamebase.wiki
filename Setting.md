@@ -23,6 +23,14 @@ Data.PlayerData.SoundState = true;
 Data.PlayerData.SoundState = false;
 ```
 
+- To turn on/off vibration in setting:
+
+``` csharp
+Data.PlayerData.VibrationState = true;
+// or
+Data.PlayerData.VibrationState = false;
+```
+
 - To play music:
 
 ``` csharp
