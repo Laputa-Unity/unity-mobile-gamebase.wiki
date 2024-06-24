@@ -13,7 +13,7 @@
 
 ![image](https://github.com/Laputa-Unity/unity-mobile-gamebase/assets/52252046/b892cdbb-59b8-45fb-9870-4ca3e968772b)
 
-## Show/Hide
+## Show/Hide popup
 - Show popup
 ```csharp
 PopupController.Instance.Show<PopupInGame>();
