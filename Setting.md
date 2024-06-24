@@ -5,7 +5,7 @@
   - **Background music:** this is the sound of long music segments played continuously or repeated during gameplay.
   - **Effect sound:** this is the sound for effects. It's usually short and played when there is an interaction or effect happening in the game.
 
-# Usages
+# Uses
 - To turn on/off music in setting:
 
 ``` csharp
