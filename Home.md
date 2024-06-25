@@ -10,7 +10,7 @@
 - [Internet]()
 - [Loading]()
 ## Extension Packages
-- [Custom Data Storage](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Data-storage)
+- [Custom Data Storage](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Data-Storage)
 - [Custom Build Report](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Build-Report)
 - [Custom Hierarchy](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Custom-Hierarchy)
 - [Custom Inspector](https://github.com/Laputa-Unity/unity-mobile-gamebase/wiki/Custom-Inspector)
